@@ -15,6 +15,7 @@ The dataset is available on Hugging Face.
 
 https://huggingface.co/datasets/Abhis4e/Panchayat-multimodal-dataset
 
+![All Time Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2FAbhis4e%2FPanchayat-multimodal-dataset%3Fexpand%255B%255D%3Ddownloads%26expand%255B%255D%3DdownloadsAllTime&query=%24.downloadsAllTime&label=All%20Time%20Downloads&color=brightgreen)
 
 ***Citation***
 
